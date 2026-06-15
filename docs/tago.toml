@@ -1,0 +1,10 @@
+title       = "otovn"
+baseURL     = "https://otovn-cli.tamnd.com/"
+description = "A command line for otovn."
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/otovn-cli"
